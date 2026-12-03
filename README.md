@@ -15,7 +15,7 @@ Canopy+ is available on the tvOS App Store. Voice search for "canopy plus"!
 <a href='https://apps.apple.com/us/app/canopy/id6742864890'><img height='60' alt='Download on the App Store' src='assets/app-store-badge.png'/></a>
 
 ## Join the TestFlight Beta
-Try new versions before they reach the App Store: https://testflight.apple.com/join/rtWTrWyJ
+Newest features arrive on TestFlight: https://testflight.apple.com/join/rtWTrWyJ
 
 ## Plex Login
 Canopy+ uses the standard Plex QR-based login and supports regular accounts and managed Home users (including PIN enforcement).
