@@ -65,7 +65,8 @@ On every playback, Canopy+ POSTs this JSON to the webhook:
 #### CoreELEC / Kodi
 Requires PKC, using **add-on paths** (PKC's default). PKC names every library item it syncs `plugin://plugin.video.plexkodiconnect…?plex_id=<ratingKey>&…`, so Home Assistant can find the Kodi item for a Plex rating key by asking Kodi directly, then play it from Kodi's own library. Nothing runs on the Kodi box. This doesn't work with PKC's direct paths.
 
-PKC quirk: any TV show set to "hide seasons" in Plex won't sync properly. Make sure all your shows show their seasons. This is a longtime Plex API issue that PKC hasn't been able to work around.
+> [!WARNING]
+> Any TV show set to "hide seasons" in Plex won't sync properly in PKC. Make sure all your shows show their seasons. This is a longtime Plex API issue that PKC hasn't been able to work around.
 
 1. In Kodi, turn on **Settings › Services › Control › Allow remote control via HTTP**. Note the port (default `8080`), username (default `kodi`) and password.
 2. Put the Kodi password in `secrets.yaml`, in the same folder as `configuration.yaml` (create the file if it doesn't exist):
