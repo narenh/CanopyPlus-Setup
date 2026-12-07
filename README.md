@@ -21,7 +21,7 @@ Newest features arrive on TestFlight: https://testflight.apple.com/join/rtWTrWyJ
 Canopy+ uses the standard Plex QR-based login and supports regular accounts and managed Home users (including PIN enforcement).
 
 ## Default Video Player
-Canopy+ uses a custom playback UI on top of [AetherEngine](https://github.com/superuser404notfound/AetherEngine), allowing native support for Dolby Vision Profiles 5 and 8, with on-the-fly conversion of 7 to 8.1. DD+ (lossy) Atmos is also passed natively via Dolby MAT. HLG is converted to HDR10, and HDR10+ metadata is transmitted automatically on the 3rd and 4th gen.
+Canopy+ uses a custom playback UI on top of [AetherEngine](https://github.com/superuser404notfound/AetherEngine), allowing native support for Dolby Vision Profiles 5 and 8, with on-the-fly conversion of 7 to 8.1 and full support for FEL. DD+ (lossy) Atmos is also passed natively via Dolby MAT, and TrueHD Atmos/DTS:X losslessly rendered and passed as 16-ch lossless PCM (MAT). HLG is converted to HDR10, and HDR10+ metadata is transmitted automatically on the 3rd and 4th gen.
 
 ## External Player
 Canopy+ can hand playback off to another box, like **CoreELEC** or an **Nvidia Shield**, for formats the Apple TV can't play properly. You browse on the Apple TV, and playback starts on the other device.
